@@ -1,0 +1,13 @@
+{
+  "name": "wal-db",
+  "version": "1.0.0",
+  "description": "A simple key-value database with Write-Ahead Logging (WAL)",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["database", "wal", "write-ahead-log", "key-value"],
+  "author": "",
+  "license": "ISC"
+}
